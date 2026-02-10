@@ -16,7 +16,7 @@ npm install -g @frostoven/squoosh-cli
 
 
 
-基本功能：
+## 基本功能
 
 自动识别Intel，AMD和NVIDIA显卡，尝试调用AV1编码硬件加速。
 
@@ -28,7 +28,7 @@ npm install -g @frostoven/squoosh-cli
 
 
 
-使用方法：
+## 使用方法
 
 直接在需要处理图片的目录打开命令行，然后执行 ./jtavif.ps1
 
