@@ -8,7 +8,9 @@
 
 npm install -g @frostoven/squoosh-cli
 
-安装CPU转码软件包。
+
+
+以安装CPU转码软件包。
 
 
 
@@ -26,6 +28,8 @@ npm install -g @frostoven/squoosh-cli
 
 尽量自动使用YUV444和10bit色，减少画质损失。如果不支持YUV444会自动降级。
 
+通过名称检查自动识别已经转换过的图片，自动跳过已经完成的任务，因此可以分几次完成任务，适合很多图片的场景。
+
 
 
 ## 使用方法
@@ -39,3 +43,7 @@ npm install -g @frostoven/squoosh-cli
 注：
 
 代码由人类（我）提供思路，然后大量使用Ai编写实际代码。
+
+我用这个脚本连续转换了上万张以前的老图片，运行良好。我用的是Intel arc 750显卡。
+
+
